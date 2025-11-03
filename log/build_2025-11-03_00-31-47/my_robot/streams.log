@@ -1,0 +1,42 @@
+[0.413s] Invoking command in '/home/hyunsoo/ros2_ws/build/my_robot': PYTHONPATH=/home/hyunsoo/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/hyunsoo/ros2_ws/build/my_robot/build
+[0.569s] running develop
+[0.662s] Removing /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my-robot.egg-link (link to .)
+[0.685s] Invoked command in '/home/hyunsoo/ros2_ws/build/my_robot' returned '0': PYTHONPATH=/home/hyunsoo/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/hyunsoo/ros2_ws/build/my_robot/build
+[0.686s] Invoking command in '/home/hyunsoo/ros2_ws/src/my_robot': PYTHONPATH=/home/hyunsoo/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/hyunsoo/ros2_ws/build/my_robot/build install --record /home/hyunsoo/ros2_ws/build/my_robot/install.log --single-version-externally-managed install_data --force
+[0.828s] running egg_info
+[0.829s] writing ../../build/my_robot/my_robot.egg-info/PKG-INFO
+[0.829s] writing dependency_links to ../../build/my_robot/my_robot.egg-info/dependency_links.txt
+[0.829s] writing entry points to ../../build/my_robot/my_robot.egg-info/entry_points.txt
+[0.829s] writing requirements to ../../build/my_robot/my_robot.egg-info/requires.txt
+[0.829s] writing top-level names to ../../build/my_robot/my_robot.egg-info/top_level.txt
+[0.831s] reading manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[0.831s] writing manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[0.831s] running build
+[0.832s] running build_py
+[0.832s] creating /home/hyunsoo/ros2_ws/build/my_robot/build
+[0.832s] creating /home/hyunsoo/ros2_ws/build/my_robot/build/lib
+[0.832s] creating /home/hyunsoo/ros2_ws/build/my_robot/build/lib/my_robot
+[0.832s] copying my_robot/sensor_fusion_node.py -> /home/hyunsoo/ros2_ws/build/my_robot/build/lib/my_robot
+[0.832s] copying my_robot/__init__.py -> /home/hyunsoo/ros2_ws/build/my_robot/build/lib/my_robot
+[0.832s] running install
+[0.832s] running install_lib
+[0.833s] creating /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot
+[0.833s] copying /home/hyunsoo/ros2_ws/build/my_robot/build/lib/my_robot/sensor_fusion_node.py -> /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot
+[0.833s] copying /home/hyunsoo/ros2_ws/build/my_robot/build/lib/my_robot/__init__.py -> /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot
+[0.834s] byte-compiling /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot/sensor_fusion_node.py to sensor_fusion_node.cpython-310.pyc
+[0.834s] byte-compiling /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot/__init__.py to __init__.cpython-310.pyc
+[0.834s] running install_data
+[0.834s] copying resource/my_robot -> /home/hyunsoo/ros2_ws/install/my_robot/share/ament_index/resource_index/packages
+[0.834s] copying package.xml -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot
+[0.834s] copying launch/gazebo_with_robot.launch.py -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot/launch
+[0.834s] copying launch/navigation.launch.py -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot/launch
+[0.835s] copying launch/gazebo.launch.py -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot/launch
+[0.835s] copying launch/display.launch.py -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot/launch
+[0.835s] copying urdf/turtlebot3_with_sensors.urdf -> /home/hyunsoo/ros2_ws/install/my_robot/share/my_robot/urdf
+[0.835s] running install_egg_info
+[0.836s] Copying ../../build/my_robot/my_robot.egg-info to /home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot-0.0.0-py3.10.egg-info
+[0.837s] running install_scripts
+[0.850s] Installing sensor_fusion_node script to /home/hyunsoo/ros2_ws/install/my_robot/lib/my_robot
+[0.851s] Installing vlm_vqa_node script to /home/hyunsoo/ros2_ws/install/my_robot/lib/my_robot
+[0.851s] writing list of installed files to '/home/hyunsoo/ros2_ws/build/my_robot/install.log'
+[0.870s] Invoked command in '/home/hyunsoo/ros2_ws/src/my_robot' returned '0': PYTHONPATH=/home/hyunsoo/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hyunsoo/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/hyunsoo/ros2_ws/build/my_robot/build install --record /home/hyunsoo/ros2_ws/build/my_robot/install.log --single-version-externally-managed install_data --force

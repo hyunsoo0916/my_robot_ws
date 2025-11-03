@@ -1,0 +1,4 @@
+[console_scripts]
+sensor_fusion_node = my_robot.sensor_fusion_node:main
+vlm_vqa_node = my_robot.scripts.vlm_vqa_node:main
+

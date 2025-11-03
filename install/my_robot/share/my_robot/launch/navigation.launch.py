@@ -1,0 +1,1 @@
+/home/hyunsoo/ros2_ws/build/my_robot/launch/navigation.launch.py
